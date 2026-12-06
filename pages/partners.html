@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Partners &amp; Collaborators • Obsyde</title>
+    <link rel="stylesheet" href="../assets/css/pages.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="icon" type="image/png" href="../assets/images/Sample 2.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+<header class="site-header" id="site-header">
+    <div class="header-container">
+        <a href="/index.html" class="topbar-logo">
+            <img src="/assets/images/Sample 2.png" alt="Obsyde Logo">
+            <span class="logo-text">Obsyde</span>
+        </a>
+        <div class="topbar-datetime" id="topbarDateTime" aria-label="Current Date and Time">
+            <span class="tb-time" id="tbTime">--:--</span>
+            <span class="tb-date" id="tbDate">--- --</span>
+        </div>
+        <nav class="topbar-nav" id="topbarNav">
+            <ul>
+                <li><a href="/pages/about.html" data-preview-title="01 // Identity &amp; Lore" data-preview-desc="Who I am, my design philosophy, and the story behind Obsyde." data-preview-icon="fa-solid fa-fingerprint">About</a></li>
+                <li><a href="/pages/stack.html" data-preview-title="02 // System Arsenal" data-preview-desc="Languages, frameworks, and tools powering my builds." data-preview-icon="fa-solid fa-microchip">Stack</a></li>
+                <li><a href="/pages/projects.html" data-preview-title="03 // Selected Works" data-preview-desc="Interactive case studies, live demos, and code architecture." data-preview-icon="fa-solid fa-code-branch">Projects</a></li>
+            </ul>
+        </nav>
+        <div class="topbar-actions">
+            <div class="topbar-search">
+                <div class="search-container" id="search-container">
+                    <button class="search-toggle-btn" id="search-toggle" aria-label="Toggle Search"><i class="fa-solid fa-magnifying-glass search-icon"></i></button>
+                    <input type="text" id="portfolio-search" placeholder="Search pages, blogs, socials..." autocomplete="off">
+                    <kbd class="search-shortcut">Ctrl K</kbd>
+                    <button class="search-close-btn" id="search-close" aria-label="Close Search"><i class="fa-solid fa-xmark"></i></button>
+                    <div class="search-dropdown" id="search-dropdown"></div>
+                </div>
+            </div>
+            <div class="settings-wrapper">
+                <button class="topbar-settings-menu" id="settings-btn" aria-label="Open Settings"><i class="fa-solid fa-gear"></i></button>
+                <div class="action-center" id="action-center">
+                    <div class="ac-header"><span>Settings</span><span class="ac-badge">v2.0</span></div>
+                    <div class="obsyde-hud-settings">
+                        <div class="hud-segmented-control" role="tablist">
+                            <div class="hud-segment-glider" id="hudGlider"></div>
+                            <button type="button" class="hud-segment-btn active" data-hud-tab="visuals" role="tab" aria-selected="true"><i class="fa-solid fa-palette"></i> Visuals</button>
+                            <button type="button" class="hud-segment-btn" data-hud-tab="system" role="tab" aria-selected="false"><i class="fa-solid fa-sliders"></i> System &amp; OS</button>
+                        </div>
+                        <div class="hud-tab-pane active" id="hud-pane-visuals">
+                            <div class="hud-group">
+                                <span class="hud-group-label">Theme Matrix</span>
+                                <div class="hud-micro-grid grid-2">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="theme" data-value="dark"><span class="wf-title">Dark</span></button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="theme" data-value="light"><span class="wf-title">Light</span></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hud-tab-pane" id="hud-pane-system"></div>
+                    </div>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Navigation" aria-controls="topbarNav" aria-expanded="false"><i class="fa-solid fa-bars" id="menuToggleIcon"></i></button>
+            <div class="topbar-cta"><a href="/pages/contact.html" class="cta-button">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a></div>
+        </div>
+    </div>
+</header>
+
+<main class="projects-page-main">
+    <section class="projects-hero-section py-6">
+        <div class="obsyde-container about-hero-grid">
+            <div class="about-hero-content">
+                <h1 class="about-headline float-up">Partners &amp; <span class="text-accent">Allies</span>.</h1>
+                <p class="about-lead-desc float-up">Platforms, infrastructure services, and tools powering the Obsyde development ecosystem.</p>
+            </div>
+            <div class="about-hero-graphic" aria-hidden="true"><i class="fa-solid fa-handshake hero-watermark-icon"></i><div class="hero-glow-blob"></div></div>
+        </div>
+    </section>
+    <section class="projects-grid-section py-6">
+        <div class="obsyde-container" style="max-width: 1280px;">
+            <div id="partnersContainer" class="partners-grid"></div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer" id="site-footer">
+    <div class="footer-container">
+        <div class="footer-top">
+            <div class="footer-cta-copy"><h2>Ready to build something distinct?</h2><p>Available for freelance architecture, UI engineering, and full-stack builds.</p></div>
+            <div class="footer-cta-actions">
+                <button class="footer-copy-btn" id="copy-email-btn" data-email="abirxxdbrine2024@gmail.com" aria-label="Copy Email"><i class="fa-regular fa-copy" id="copy-icon"></i><span id="copy-text">abirxxdbrine2024@gmail.com</span></button>
+                <a href="/pages/contact.html" class="cta-button">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-middle">
+            <div class="footer-brand">
+                <a href="/index.html" class="footer-logo"><img src="../assets/images/Sample 2.png" alt="Obsyde Logo"><span>Obsyde</span></a>
+                <p class="footer-tagline">Built Different • Made Distinct</p>
+            </div>
+            <div class="footer-links-group">
+                <div class="footer-col"><span class="footer-col-title">Navigation</span><ul><li><a href="/index.html">Home</a></li><li><a href="/pages/about.html">About</a></li><li><a href="/pages/projects.html">Projects</a></li><li><a href="/pages/contact.html">Contact</a></li></ul></div>
+                <div class="footer-col"><span class="footer-col-title">System</span><ul><li><a href="/pages/system/updates.html">Update Catalogue</a></li><li><a href="/pages/partners.html">Partners &amp; Allies</a></li><li><a href="/pages/system/terms.html">Terms and Conditions</a></li><li><a href="/pages/system/privacy.html">Privacy Policy</a></li></ul></div>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom"><span class="footer-copy">© 2026 OBSYDE</span></div>
+    </div>
+</footer>
+
+<script src="../assets/js/main.js"></script>
+<script>
+    (async function renderPartners() {
+        const container = document.getElementById("partnersContainer");
+        if (!container) return;
+
+        const socialIconMap = {
+            youtube: "fa-brands fa-youtube",
+            x: "fa-brands fa-x-twitter",
+            instagram: "fa-brands fa-instagram",
+            tiktok: "fa-brands fa-tiktok",
+            facebook: "fa-brands fa-facebook",
+            linkedin: "fa-brands fa-linkedin"
+        };
+
+        function createExternalLink(url, label, className) {
+            const parsedUrl = new URL(url, window.location.href);
+            if (!["http:", "https:"].includes(parsedUrl.protocol)) {
+                throw new TypeError(`Unsupported URL protocol for ${label}.`);
+            }
+
+            const link = document.createElement("a");
+            link.href = parsedUrl.href;
+            link.target = "_blank";
+            link.rel = "noopener noreferrer";
+            link.className = className;
+            return link;
+        }
+
+        try {
+            let response = await fetch("/data/partners.json");
+            if (!response.ok) response = await fetch("../data/partners.json");
+            if (!response.ok) {
+                throw new Error(`HTTP ${response.status} — Make sure data/partners.json exists in your data folder.`);
+            }
+
+            const partners = await response.json();
+            if (!Array.isArray(partners) || partners.length === 0) {
+                throw new TypeError("Partners data must be a non-empty array.");
+            }
+
+            const fragment = document.createDocumentFragment();
+            partners.forEach((partner, index) => {
+                if (!partner || typeof partner.name !== "string" || typeof partner.website !== "string") {
+                    throw new TypeError(`Invalid partner entry at index ${index}.`);
+                }
+
+                const card = document.createElement("article");
+                card.className = "partner-card";
+                const top = document.createElement("div");
+                top.className = "partner-card-top";
+
+                const header = document.createElement("div");
+                header.className = "partner-header-row";
+                const avatar = document.createElement("img");
+                avatar.src = partner.logo || "";
+                avatar.alt = partner.name;
+                avatar.className = "partner-avatar";
+                avatar.addEventListener("error", () => {
+                    avatar.src = "../assets/images/icons/default-favicon.png";
+                    avatar.alt = `${partner.name} avatar placeholder`;
+                }, { once: true });
+
+                const meta = document.createElement("div");
+                meta.className = "partner-meta";
+                const name = document.createElement("span");
+                name.className = "partner-name";
+                name.textContent = partner.name;
+                name.title = partner.name;
+                const role = document.createElement("span");
+                role.className = "partner-role-badge";
+                role.textContent = partner.role || "";
+                meta.append(name, role);
+                header.append(avatar, meta);
+
+                const location = document.createElement("span");
+                location.className = "partner-location";
+                const locationIcon = document.createElement("i");
+                locationIcon.className = "fa-solid fa-location-dot";
+                locationIcon.style.color = "#e11d48";
+                locationIcon.style.marginRight = "4px";
+                locationIcon.setAttribute("aria-hidden", "true");
+                location.append(locationIcon, document.createTextNode(partner.location || ""));
+
+                const description = document.createElement("p");
+                description.className = "partner-desc";
+                description.textContent = partner.description || "";
+                top.append(header, location, description);
+
+                const footer = document.createElement("div");
+                footer.className = "partner-card-footer";
+                const website = createExternalLink(partner.website, `${partner.name} website`, "cta-button");
+                website.classList.add("partner-visit-btn");
+                website.append(document.createTextNode("Visit Website "));
+                const websiteIcon = document.createElement("i");
+                websiteIcon.className = "fa-solid fa-arrow-up-right-from-square";
+                websiteIcon.setAttribute("aria-hidden", "true");
+                website.appendChild(websiteIcon);
+
+                const socials = document.createElement("div");
+                socials.className = "partner-socials-row";
+                if (partner.socials && typeof partner.socials === "object" && !Array.isArray(partner.socials)) {
+                    Object.entries(partner.socials).forEach(([platform, url]) => {
+                        if (typeof url !== "string" || !url) return;
+                        const socialLink = createExternalLink(url, `${partner.name} ${platform}`, "footer-bubble");
+                        socialLink.setAttribute("aria-label", platform);
+                        socialLink.title = platform;
+                        const socialIcon = document.createElement("i");
+                        socialIcon.className = socialIconMap[platform] || "fa-solid fa-link";
+                        socialIcon.setAttribute("aria-hidden", "true");
+                        socialLink.appendChild(socialIcon);
+                        socials.appendChild(socialLink);
+                    });
+                }
+
+                footer.append(socials, website);
+                card.append(top, footer);
+                fragment.appendChild(card);
+            });
+            container.replaceChildren(fragment);
+        } catch (error) {
+            console.error("Partners Render Error:", error);
+            const errorBox = document.createElement("div");
+            errorBox.style.cssText = "grid-column:1/-1;padding:20px;border:1px solid #e11d48;border-radius:12px;background:rgba(225,29,72,.1);color:#fda4af;font-family:monospace";
+            const errorTitle = document.createElement("strong");
+            errorTitle.textContent = "Render Error: ";
+            errorBox.append(errorTitle, document.createTextNode(error instanceof Error ? error.message : String(error)));
+            container.replaceChildren(errorBox);
+        }
+    })();
+</script>
+</body>
+</html>

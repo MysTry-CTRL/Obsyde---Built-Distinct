@@ -1,0 +1,34 @@
+[
+  {
+    "version": "v2.0.0",
+    "badge": "Major Release",
+    "date": "December 2026",
+    "title": "Obsyde v2.0 Core Launch & System Architecture",
+    "changes": [
+      "Migrated portfolio architecture to dynamic JSON data loaders for projects, tech arsenal, and system updates.",
+      "Introduced the OS-inspired Settings HUD with persistent maroon dark/light theme matrix states and customizable topbar/footer layout floatiness.",
+      "Built advanced global keyboard search (Ctrl+K) covering system pages, logs, and socials with real-time arrow key navigation.",
+      "Added immersive multi-step interactive welcome tour featuring a brand name dust particle animation and live customizer preview.",
+      "Added live local time & date integration directly inside the site footer and mobile responsive topbar."
+    ]
+  },
+  {
+    "version": "v1.9.9",
+    "badge": "Stable Update",
+    "date": "November 2026",
+    "title": "Bug Fixes, UI Polish & Security Enhancements",
+    "changes": [
+      "Fixed mobile hamburger menu feedback link so it no longer triggers the contact form.",
+      "Optimized updates page and form fields for smooth rendering on very small mobile phones.",
+      "Updated all Discord and social user links to point to official verified profiles.",
+      "Adjusted form placeholders for improved contrast across both dark and light theme modes.",
+      "Replaced public form Google reCAPTCHA with Cloudflare Turnstile and integrated Google reCAPTCHA v2 on the feedback form.",
+      "Locked Dark Reader extension to protect site custom themes from external repainting.",
+      "Added Patreon support form and mandatory agreement checkboxes on contact and feedback submissions.",
+      "Added Updates Catalogue link to the footer and aligned brand art for optimal visual comfort.",
+      "Enhanced homepage stat cards with contextual topic icons and smooth hover animations.",
+      "Introduced colorful controls to code windows and updated skills scrolls with accurate Simple Icons.",
+      "Removed the Admin Dashboard link from the site footer."
+    ]
+  }
+]

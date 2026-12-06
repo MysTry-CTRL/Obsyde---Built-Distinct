@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedbacks • Obsyde</title>
+    <link rel="stylesheet" href="../../assets/css/pages.css">
+    <link rel="stylesheet" href="../../assets/css/style.css">
+    <link rel="icon" type="image/png" href="../../assets/images/Sample 2.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+<!-- ================================
+   TOPBAR
+================================ -->
+<header class="site-header" id="site-header">
+    <div class="header-container">
+        <!-- Logo -->
+        <a href="/index.html" class="topbar-logo">
+            <img src="/assets/images/Sample 2.png" alt="Obsyde Logo">
+            <span class="logo-text">Obsyde</span>
+        </a>
+
+        <!-- Mobile-Only Topbar Live Time & Date -->
+        <div class="topbar-datetime" id="topbarDateTime" aria-label="Current Date and Time">
+            <span class="tb-time" id="tbTime">--:--</span>
+            <span class="tb-date" id="tbDate">--- --</span>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="topbar-nav" id="topbarNav">
+            <ul>
+                <li>
+                    <a href="/pages/about.html"
+                       data-preview-title="01 // Identity & Lore"
+                       data-preview-desc="Who I am, my design philosophy, and the story behind Obsyde."
+                       data-preview-icon="fa-solid fa-fingerprint">About</a>
+                </li>
+                <li>
+                    <a href="/pages/stack.html"
+                       data-preview-title="02 // System Arsenal"
+                       data-preview-desc="Languages, frameworks, and tools powering my builds."
+                       data-preview-icon="fa-solid fa-microchip">Stack</a>
+                </li>
+                <li>
+                    <a href="/pages/projects.html"
+                       data-preview-title="03 // Selected Works"
+                       data-preview-desc="Interactive case studies, live demos, and code architecture."
+                       data-preview-icon="fa-solid fa-code-branch">Projects</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Right Side Group -->
+        <div class="topbar-actions">
+            <!-- Search Bar Container -->
+            <div class="topbar-search">
+                <div class="search-container" id="search-container">
+                    <button class="search-toggle-btn" id="search-toggle" aria-label="Toggle Search">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    </button>
+                    <input type="text" id="portfolio-search" placeholder="Search pages, blogs, socials..." autocomplete="off">
+                    <kbd class="search-shortcut">Ctrl K</kbd>
+                    <button class="search-close-btn" id="search-close" aria-label="Close Search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="search-dropdown" id="search-dropdown"></div>
+                </div>
+            </div>
+
+            <!-- Settings & Action Center -->
+            <div class="settings-wrapper">
+                <button class="topbar-settings-menu" id="settings-btn" aria-label="Open Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+
+                <!-- Settings Dropdown -->
+                <div class="action-center" id="action-center">
+                    <div class="ac-header">
+                        <span>Settings</span>
+                        <span class="ac-badge">v2.0</span>
+                    </div>
+
+                    <div class="obsyde-hud-settings">
+                        <div class="hud-segmented-control" role="tablist">
+                            <div class="hud-segment-glider" id="hudGlider"></div>
+                            <button type="button" class="hud-segment-btn active" data-hud-tab="visuals" role="tab" aria-selected="true">
+                                <i class="fa-solid fa-palette"></i> Visuals
+                            </button>
+                            <button type="button" class="hud-segment-btn" data-hud-tab="system" role="tab" aria-selected="false">
+                                <i class="fa-solid fa-sliders"></i> System &amp; OS
+                            </button>
+                        </div>
+
+                        <div class="hud-tab-pane active" id="hud-pane-visuals">
+                            <div class="hud-group">
+                                <span class="hud-group-label">Theme Matrix</span>
+                                <div class="hud-micro-grid grid-2">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="theme" data-value="dark">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="#0D090A"/>
+                                            <circle cx="14" cy="14" r="5" fill="#9E2A3B"/>
+                                            <rect x="24" y="11" width="32" height="6" rx="2" fill="#2A1D20"/>
+                                            <rect x="10" y="25" width="60" height="10" rx="3" fill="#171113" stroke="#362428"/>
+                                        </svg>
+                                        <span class="wf-title">Dark</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="theme" data-value="light">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="#F7F3F4"/>
+                                            <circle cx="14" cy="14" r="5" fill="#8B1E2F"/>
+                                            <rect x="24" y="11" width="32" height="6" rx="2" fill="#E3D7DA"/>
+                                            <rect x="10" y="25" width="60" height="10" rx="3" fill="#FFFFFF" stroke="#DFCACE"/>
+                                        </svg>
+                                        <span class="wf-title">Light</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="hud-group">
+                                <span class="hud-group-label">Topbar Style</span>
+                                <div class="hud-micro-grid grid-3">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="topbar" data-value="default">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="4" y="4" width="72" height="8" rx="2" fill="var(--red-hover)" fill-opacity="0.35" stroke="var(--red-hover)"/>
+                                            <rect x="12" y="18" width="56" height="18" rx="3" fill="var(--border-subtle)"/>
+                                        </svg>
+                                        <span class="wf-title">Default</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="topbar" data-value="floating">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="12" y="6" width="56" height="7" rx="3.5" fill="var(--red-hover)"/>
+                                            <rect x="12" y="19" width="56" height="17" rx="3" fill="var(--border-subtle)"/>
+                                        </svg>
+                                        <span class="wf-title">Floating</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="topbar" data-value="attached">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <path d="M0 5C0 2.23858 2.23858 0 5 0H75C77.7614 0 80 2.23858 80 5V9H0V5Z" fill="var(--red-hover)"/>
+                                            <rect x="12" y="16" width="56" height="20" rx="3" fill="var(--border-subtle)"/>
+                                        </svg>
+                                        <span class="wf-title">Attached</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="hud-group">
+                                <span class="hud-group-label">Footer Style</span>
+                                <div class="hud-micro-grid grid-3">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="footer" data-value="default">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="12" y="8" width="56" height="18" rx="3" fill="var(--border-subtle)"/>
+                                            <rect x="4" y="32" width="72" height="8" rx="2" fill="var(--red-hover)" fill-opacity="0.35" stroke="var(--red-hover)"/>
+                                        </svg>
+                                        <span class="wf-title">Default</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="footer" data-value="floating">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="12" y="8" width="56" height="17" rx="3" fill="var(--border-subtle)"/>
+                                            <rect x="12" y="31" width="56" height="7" rx="3.5" fill="var(--red-hover)"/>
+                                        </svg>
+                                        <span class="wf-title">Floating</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="footer" data-value="attached">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="12" y="8" width="56" height="20" rx="3" fill="var(--border-subtle)"/>
+                                            <path d="M0 35H80V39C80 41.7614 77.7614 44 75 44H5C2.23858 44 0 41.7614 0 39V35Z" fill="var(--red-hover)"/>
+                                        </svg>
+                                        <span class="wf-title">Attached</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="hud-group">
+                                <span class="hud-group-label">Back to Top</span>
+                                <div class="hud-micro-grid grid-3">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="btt" data-value="default">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="10" y="8" width="60" height="20" rx="3" fill="var(--border-subtle)"/>
+                                            <circle cx="65" cy="34" r="4.5" stroke="var(--red-hover)" stroke-width="1.5" stroke-dasharray="2 1.5"/>
+                                            <path d="M65 36V32M65 32L63.5 33.5M65 32L66.5 33.5" stroke="var(--red-hover)" stroke-width="1.2" stroke-linecap="round"/>
+                                        </svg>
+                                        <span class="wf-title">Default</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="btt" data-value="floating">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="10" y="8" width="60" height="28" rx="3" fill="var(--border-subtle)"/>
+                                            <circle cx="63" cy="31" r="6" fill="var(--red-hover)"/>
+                                            <path d="M63 33.5V28.5M63 28.5L61 30.5M63 28.5L65 30.5" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+                                        </svg>
+                                        <span class="wf-title">Floating</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="btt" data-value="attached">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="10" y="7" width="60" height="21" rx="3" fill="var(--border-subtle)"/>
+                                            <path d="M0 33H80V39C80 41.7614 77.7614 44 75 44H5C2.23858 44 0 41.7614 0 39V33Z" fill="var(--border-default)"/>
+                                            <rect x="30" y="35.5" width="20" height="5" rx="2.5" fill="var(--red-hover)"/>
+                                        </svg>
+                                        <span class="wf-title">Attached</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hud-tab-pane" id="hud-pane-system">
+                            <div class="hud-group pc-only-block">
+                                <span class="hud-group-label">OS Interface // Desktop</span>
+                                <div class="hud-os-grid">
+                                    <button type="button" class="hud-os-card active" data-setting="os" data-value="default"><i class="fa-solid fa-bolt"></i><span>Default</span></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="macos"><i class="fa-brands fa-apple"></i><span>MacOS</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="win11"><i class="fa-brands fa-windows"></i><span>Windows 11</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="win10"><i class="fa-brands fa-windows"></i><span>Windows 10</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="linux-kde"><i class="fa-brands fa-linux"></i><span>Linux KDEs</span><em class="badge-soon">Soon</em></button>
+                                </div>
+                            </div>
+
+                            <div class="hud-group mobile-only-block">
+                                <span class="hud-group-label">OS Interface // Mobile</span>
+                                <div class="hud-os-grid">
+                                    <button type="button" class="hud-os-card active" data-setting="os" data-value="default"><i class="fa-solid fa-bolt"></i><span>Default</span></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="oneui"><i class="fa-solid fa-mobile-screen"></i><span>One UI</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="ios"><i class="fa-brands fa-apple"></i><span>iOS</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="ipados"><i class="fa-solid fa-tablet-screen-button"></i><span>iPadOS</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="winphone"><i class="fa-brands fa-windows"></i><span>Windows Phone</span><em class="badge-soon">Soon</em></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Navigation" aria-controls="topbarNav" aria-expanded="false">
+                <i class="fa-solid fa-bars" id="menuToggleIcon"></i>
+            </button>
+
+            <!-- CTA Button -->
+            <div class="topbar-cta">
+                <a href="/pages/contact.html" class="cta-button">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nav Hover Preview Modal (Desktop) -->
+    <div class="nav-preview-modal" id="nav-preview-modal" aria-hidden="true">
+        <div class="npm-header">
+            <div class="npm-icon-box"><i id="npm-icon" class="fa-solid fa-fingerprint"></i></div>
+            <span class="npm-title" id="npm-title">01 // Identity & Lore</span>
+        </div>
+        <p class="npm-desc" id="npm-desc">Who I am, my design philosophy, and the story behind Obsyde.</p>
+        <div class="npm-footer">
+            <span class="npm-hint">Click link to jump</span>
+            <i class="fa-solid fa-arrow-right-long"></i>
+        </div>
+    </div>
+</header>
+
+<!-- ================================
+   MAIN CONTENT: FEEDBACK PAGE
+================================ -->
+<main class="projects-page-main">
+    <section class="projects-hero-section py-6">
+        <div class="obsyde-container about-hero-grid">
+            <div class="about-hero-content">
+                <h1 class="about-headline float-up">
+                    Complements, suggestions, and bug <span class="text-accent">reports</span>.
+                </h1>
+                <p class="about-lead-desc float-up">
+                    Help me refine Obsyde v2.0. Drop your thoughts, feature ideas, or squashed bugs directly into the system logs.
+                </p>
+            </div>
+
+            <div class="about-hero-graphic" aria-hidden="true">
+                <i class="fa-solid fa-comments hero-watermark-icon"></i>
+                <div class="hero-glow-blob"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects-grid-section py-6">
+        <div class="obsyde-container" style="max-width: 720px;">
+            <div class="about-story-card float-up" style="padding: 32px;">
+                <div class="section-header-flex mb-4">
+                    <h2 class="section-title" style="font-size: 1.4rem;">Submit Transmission</h2>
+                    <span class="text-muted font-mono">Formspree Secured</span>
+                </div>
+
+                <form class="obsyde-contact-form" id="feedbackForm" action="https://formspree.io/f/mzernaev" method="POST">
+                    <div class="form-row-2">
+                        <div class="form-group">
+                            <label for="feedbackName">Your Name / Handle *</label>
+                            <input type="text" id="feedbackName" name="name" placeholder="e.g. Alex" required autocomplete="name">
+                        </div>
+                        <div class="form-group">
+                            <label for="feedbackEmail">Contact Email *</label>
+                            <input type="email" id="feedbackEmail" name="email" placeholder="alex@domain.com" required autocomplete="email">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="feedbackType">Feedback Category *</label>
+                        <select id="feedbackType" name="category" class="obsyde-select-input" required>
+                            <option value="Compliment">🌟 Compliment / Praise</option>
+                            <option value="Suggestion">💡 Feature Suggestion</option>
+                            <option value="Bug Report">🐛 Bug / Glitch Report</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="feedbackMessage">Your Message *</label>
+                        <textarea id="feedbackMessage" name="message" rows="5" placeholder="Share your thoughts or describe the issue..." required></textarea>
+                    </div>
+
+                    <div class="form-notice-box mb-4">
+                        <i class="fa-solid fa-shield-halved" style="color: var(--red-hover); margin-top: 3px;"></i>
+                        <p>Feedback transmissions are securely routed directly to Abir's developer inbox with a &lt; 72-second response telemetry.</p>
+                    </div>
+
+                    <button type="submit" class="cta-button" style="width: 100%; justify-content: center; padding: 14px;">
+                        Transmit Feedback <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                    <div class="form-status-banner" id="feedbackFormStatus" role="alert" aria-live="polite"></div>
+                </form>
+
+                <div id="feedbackSuccessState" style="display: none; text-align: center; padding: 40px 20px;" role="status" aria-live="polite">
+                    <i class="fa-solid fa-circle-check" style="font-size: 3rem; color: var(--red-hover); margin-bottom: 16px;"></i>
+                    <h3 style="font-family: 'Syne', sans-serif; font-size: 1.4rem; color: var(--text-primary); margin-bottom: 10px;">Transmission Successful!</h3>
+                    <p style="font-size: 0.9rem; color: var(--text-body); max-width: 420px; margin: 0 auto;">Thank you for your input. Your feedback has been successfully logged into the Obsyde system.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ================================
+   SYSTEM DOCK FOOTER
+================================ -->
+<footer class="site-footer" id="site-footer">
+    <div class="footer-container">
+        <!-- Tier 1: Action Banner -->
+        <div class="footer-top">
+            <div class="footer-cta-copy">
+                <h2>Ready to build something distinct?</h2>
+                <p>Available for freelance architecture, UI engineering, and full-stack builds.</p>
+            </div>
+            <div class="footer-cta-actions">
+                <button class="footer-copy-btn" id="copy-email-btn" data-email="abirxxdbrine2024@gmail.com" aria-label="Copy Email">
+                    <i class="fa-regular fa-copy" id="copy-icon"></i>
+                    <span id="copy-text">abirxxdbrine2024@gmail.com</span>
+                </button>
+                <a href="/pages/contact.html" class="cta-button">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <!-- Tier 2: Modular Grid -->
+        <div class="footer-middle">
+            <div class="footer-brand">
+                <a href="/index.html" class="footer-logo">
+                    <img src="../../assets/images/Sample 2.png" alt="Obsyde Logo">
+                    <span>Obsyde</span>
+                </a>
+                <p class="footer-tagline">Built Different • Made Distinct</p>
+                
+                <div class="footer-status-pill footer-datetime" id="footerDateTime">
+                    <span class="status-dot"></span>
+                    <span class="status-text">ONLINE • <span id="user-location">LOCATING...</span> <span id="dhaka-clock">00:00</span></span>
+                </div>
+
+                <!-- Social Bubbles -->
+                <div class="footer-socials">
+                    <a href="https://www.youtube.com/@AestheticAbirOfficial" target="_blank" rel="noopener noreferrer" class="footer-bubble" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/you_guessed_it_right_/" target="_blank" rel="noopener noreferrer" class="footer-bubble" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@_mystry._.reyal_" target="_blank" rel="noopener noreferrer" class="footer-bubble" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://github.com/MysTry-CTRL/" target="_blank" rel="noopener noreferrer" class="footer-bubble" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="footer-col">
+                    <span class="footer-col-title">Navigation</span>
+                    <ul>
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/pages/about.html">About</a></li>
+                        <li><a href="/pages/projects.html">Projects</a></li>
+                        <li><a href="/pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-col-title">Explore</span>
+                    <ul>
+                        <li><a href="/pages/explore/skills.html">Skills Matrix</a></li>
+                        <li><a href="/pages/explore/feedback.html">Feedback</a></li>
+                        <li><a href="/pages/explore/blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-col-title">System</span>
+                    <ul>
+                        <li><a href="/pages/system/updates.html">Update Catalogue</a></li>
+                        <li><a href="/pages/partners.html">Partners &amp; Allies</a></li>
+                        <li><a href="/pages/system/terms.html">Terms and Conditions</a></li>
+                        <li><a href="/pages/system/privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2026 OBSYDE</span>
+        </div>
+    </div>
+</footer>
+<script src="../../assets/js/main.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const form = document.getElementById("feedbackForm");
+        const successState = document.getElementById("feedbackSuccessState");
+        const status = document.getElementById("feedbackFormStatus");
+
+        if (!form || !successState || !status) return;
+
+        form.addEventListener("submit", async event => {
+            event.preventDefault();
+            const submitButton = form.querySelector('button[type="submit"]');
+            if (submitButton) submitButton.disabled = true;
+            status.className = "form-status-banner";
+            status.textContent = "";
+
+            try {
+                const response = await fetch(form.action, {
+                    method: "POST",
+                    body: new FormData(form),
+                    headers: { Accept: "application/json" }
+                });
+
+                if (!response.ok) {
+                    throw new Error(`Feedback submission failed: ${response.status}`);
+                }
+
+                form.style.display = "none";
+                successState.style.display = "block";
+            } catch (error) {
+                console.error("Error submitting feedback:", error);
+                status.textContent = "Transmission failed. Please check your network connection and try again.";
+                status.classList.add("error");
+            } finally {
+                if (submitButton) submitButton.disabled = false;
+            }
+        });
+    });
+</script>
+</body>
+</html>

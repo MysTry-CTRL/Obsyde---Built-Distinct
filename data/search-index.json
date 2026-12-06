@@ -1,0 +1,88 @@
+[
+  {
+    "title": "Home Dashboard",
+    "category": "Navigation",
+    "url": "/index.html",
+    "keywords": "home, portfolio, abir biswas, index, start"
+  },
+  {
+    "title": "About Me",
+    "category": "Navigation",
+    "url": "/pages/about.html",
+    "keywords": "about, bio, background, developer, age, experience"
+  },
+  {
+    "title": "Tech Stack & Arsenal",
+    "category": "Navigation",
+    "url": "/pages/stack.html",
+    "keywords": "stack, arsenal, tools, technologies, python, javascript, html, css"
+  },
+  {
+    "title": "Projects Gallery",
+    "category": "Navigation",
+    "url": "/pages/projects.html",
+    "keywords": "projects, work, development, portfolio items, apps"
+  },
+  {
+    "title": "Contact Briefs",
+    "category": "Navigation",
+    "url": "/pages/contact.html",
+    "keywords": "contact, hire, email, message, project brief, form"
+  },
+  {
+    "title": "Skills Matrix",
+    "category": "Explore",
+    "url": "/pages/explore/skills.html",
+    "keywords": "skills, matrix, proficiency, frontend, backend, tools"
+  },
+  {
+    "title": "Community Feedback",
+    "category": "Explore",
+    "url": "/pages/explore/feedback.html",
+    "keywords": "feedback, review, comments, thoughts, form"
+  },
+  {
+    "title": "Developer Blog",
+    "category": "Explore",
+    "url": "/pages/explore/blog.html",
+    "keywords": "blog, articles, guides, posts, tech"
+  },
+  {
+    "title": "Update Catalogue",
+    "category": "System",
+    "url": "/pages/system/updates.html",
+    "keywords": "updates, changelog, releases, v2.0, versions"
+  },
+  {
+    "title": "Terms and Conditions",
+    "category": "System",
+    "url": "/pages/system/terms.html",
+    "keywords": "terms, conditions, legal, agreement, license"
+  },
+  {
+    "title": "Privacy Policy",
+    "category": "System",
+    "url": "/pages/system/privacy.html",
+    "keywords": "privacy, policy, data, storage, security"
+  },
+  {
+    "title": "Partners & Allies",
+    "category": "System",
+    "url": "/pages/partners.html",
+    "keywords": "partners, allies, collaborators, infrastructure, vercel, github, formspree"
+  },
+  {
+    "title": "GitHub Profile",
+    "category": "Socials",
+    "url": "https://github.com/AbirXxdBrine",
+    "keywords": "github, repository, code, profile, socials",
+    "external": true
+  },
+  {
+    "title": "Direct Email (abirxxdbrine2024@gmail.com)",
+    "category": "Socials",
+    "url": "mailto:abirxxdbrine2024@gmail.com",
+    "keywords": "email, mail, contact, direct, socials",
+    "external": true
+  }
+]

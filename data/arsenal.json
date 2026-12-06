@@ -1,0 +1,52 @@
+[
+  {
+    "category": "Frontend & UI",
+    "items": [
+      {
+        "name": "HTML5",
+        "icon": "fa-brands fa-html5",
+        "level": "Pro"
+      },
+      {
+        "name": "CSS3",
+        "icon": "fa-brands fa-css3-alt",
+        "level": "Intermediate"
+      },
+      {
+        "name": "JavaScript",
+        "icon": "fa-brands fa-js",
+        "level": "Basic"
+      }
+    ]
+  },
+  {
+    "category": "Backend & Scripting",
+    "items": [
+      {
+        "name": "Python",
+        "icon": "fa-brands fa-python",
+        "level": "Intermediate"
+      }
+    ]
+  },
+  {
+    "category": "Tools & Deployment",
+    "items": [
+      {
+        "name": "GitHub",
+        "icon": "fa-brands fa-github",
+        "level": "Core Tool"
+      },
+      {
+        "name": "VS Code",
+        "icon": "fa-solid fa-code",
+        "level": "Core Tool"
+      },
+      {
+        "name": "Netlify & Vercel",
+        "icon": "fa-solid fa-cloud-arrow-up",
+        "level": "Core Tool"
+      }
+    ]
+  }
+]

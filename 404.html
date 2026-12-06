@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 • Page Not Found • Obsyde</title>
+    <link rel="stylesheet" href="/assets/css/pages.css">
+    <link rel="stylesheet" href="/assets/css/style.css">
+    <link rel="icon" type="image/png" href="/assets/images/Sample 2.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+
+<!-- ================================
+   TOPBAR (404 SIMPLIFIED)
+================================ -->
+<header class="site-header" id="site-header">
+    <div class="header-container">
+        <!-- Logo on the left -->
+        <a href="/index.html" class="topbar-logo">
+            <img src="/assets/images/Sample 2.png" alt="Obsyde Logo">
+            <span class="logo-text">Obsyde</span>
+        </a>
+
+        <!-- Right Side Actions: Back to Home + Search + Settings -->
+        <div class="topbar-actions" style="margin-left: auto; display: flex; align-items: center; gap: 12px;">
+            <div class="topbar-cta">
+                <a href="/index.html" class="cta-button" style="padding: 6px 14px; font-size: 0.85rem;">
+                    <i class="fa-solid fa-house"></i> Home
+                </a>
+            </div>
+
+            <div class="topbar-search">
+                <div class="search-container" id="search-container">
+                    <button class="search-toggle-btn" id="search-toggle" aria-label="Toggle Search">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    </button>
+                    <input type="text" id="portfolio-search" placeholder="Search pages, blogs..." autocomplete="off">
+                    <kbd class="search-shortcut">Ctrl K</kbd>
+                    <button class="search-close-btn" id="search-close" aria-label="Close Search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="search-dropdown" id="search-dropdown"></div>
+                </div>
+            </div>
+
+            <div class="settings-wrapper">
+                <button class="topbar-settings-menu" id="settings-btn" aria-label="Open Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+                <div class="action-center" id="action-center">
+                    <div class="ac-header">
+                        <span>Settings</span>
+                        <span class="ac-badge">v2.0</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<!-- ================================
+   MAIN CONTENT: 404 ERROR
+================================ -->
+<main class="projects-page-main">
+    <section class="projects-hero-section py-6">
+        <div class="obsyde-container about-hero-grid">
+            <div class="about-hero-content">
+                <span class="update-badge float-up" style="margin-bottom: 12px; display: inline-block;">System Exception</span>
+                <h1 class="about-headline float-up">
+                    404 <span class="text-accent">Error</span>.
+                </h1>
+                <p class="about-lead-desc float-up">
+                    The requested routing pointer could not be resolved in the Obsyde file system matrix.
+                </p>
+                <div class="float-up" style="display: flex; gap: 16px; margin-top: 24px; flex-wrap: wrap;">
+                    <a href="/index.html" class="cta-button">Return Home <i class="fa-solid fa-house"></i></a>
+                    <a href="/pages/contact.html" class="cta-button" style="background: transparent; border: 1px solid var(--border-subtle); color: var(--text-primary);">Report Glitch <i class="fa-solid fa-bug"></i></a>
+                </div>
+            </div>
+
+            <div class="about-hero-graphic" aria-hidden="true">
+                <i class="fa-solid fa-triangle-exclamation hero-watermark-icon"></i>
+                <div class="hero-glow-blob"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects-grid-section py-6">
+        <div class="obsyde-container" style="max-width: 840px;">
+            <div class="about-story-card legal-doc-card float-up">
+                <div class="blog-meta legal-doc-header">
+                    <div class="update-version-group">
+                        <span class="blog-date font-mono" style="font-weight: 600;">ERR_NOT_FOUND</span>
+                        <span class="update-badge">Status 404</span>
+                    </div>
+                    <span class="text-muted font-mono" id="errorPathDisplay">/path/unknown</span>
+                </div>
+                <div class="legal-section">
+                    <h3>Diagnostic Log</h3>
+                    <p style="margin-bottom: 12px;">
+                        The URL you entered or navigated to does not exist or has been relocated within the portfolio core architecture.
+                    </p>
+                    <div class="form-notice-box">
+                        <i class="fa-solid fa-terminal" style="color: var(--red-hover); margin-top: 3px;"></i>
+                        <p>Automatic redirect telemetry engaged. Returning to dashboard home in <span id="redirectCountdown" style="color: var(--text-primary); font-weight: 600;">10</span> seconds...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ================================
+   FOOTER
+================================ -->
+<footer class="site-footer" id="site-footer">
+    <div class="footer-container">
+        <div class="footer-links-group">
+            <div class="footer-col">
+                <span class="footer-col-title">Navigation</span>
+                <ul>
+                    <li><a href="/index.html">Home</a></li>
+                    <li><a href="/pages/about.html">About</a></li>
+                    <li><a href="/pages/projects.html">Projects</a></li>
+                    <li><a href="/pages/contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <span class="footer-col-title">Explore</span>
+                <ul>
+                    <li><a href="/pages/explore/skills.html">Skills Matrix</a></li>
+                    <li><a href="/pages/explore/feedback.html">Feedback</a></li>
+                    <li><a href="/pages/explore/blog.html">Blog</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <span class="footer-col-title">System</span>
+                <ul>
+                    <li><a href="/pages/system/updates.html">Update Catalogue</a></li>
+                    <li><a href="/pages/partners.html">Partners &amp; Allies</a></li>
+                    <li><a href="/pages/system/terms.html">Terms and Conditions</a></li>
+                    <li><a href="/pages/system/privacy.html">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-divider"></div>
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2026 OBSYDE • DEVELOPER PORTFOLIO</span>
+        </div>
+    </div>
+</footer>
+
+<script src="/assets/js/main.js"></script>
+<script>
+    document.addEventListener("DOMContentLoaded", () => {
+        const pathEl = document.getElementById("errorPathDisplay");
+        if (pathEl) {
+            pathEl.textContent = window.location.pathname;
+        }
+
+        let timeLeft = 10;
+        const countdownEl = document.getElementById("redirectCountdown");
+        const timer = setInterval(() => {
+            timeLeft--;
+            if (countdownEl) countdownEl.textContent = timeLeft;
+            if (timeLeft <= 0) {
+                clearInterval(timer);
+                window.location.href = "/index.html";
+            }
+        }, 1000);
+    });
+</script>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accepted Payment Methods &amp; Billing Guide • Obsyde</title>
+    <link rel="stylesheet" href="../../../assets/css/pages.css">
+    <link rel="stylesheet" href="../../../assets/css/style.css">
+    <link rel="icon" type="image/png" href="../../../assets/images/Sample 2.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+</head>
+<body>
+<header class="site-header" id="site-header">
+    <div class="header-container">
+        <a href="/index.html" class="topbar-logo">
+            <img src="/assets/images/Sample 2.png" alt="Obsyde Logo">
+            <span class="logo-text">Obsyde</span>
+        </a>
+        <div class="topbar-datetime" id="topbarDateTime" aria-label="Current Date and Time">
+            <span class="tb-time" id="tbTime">--:--</span>
+            <span class="tb-date" id="tbDate">--- --</span>
+        </div>
+        <nav class="topbar-nav" id="topbarNav">
+            <ul>
+                <li>
+                    <a href="/pages/about.html"
+                       data-preview-title="01 // Identity & Lore"
+                       data-preview-desc="Who I am, my design philosophy, and the story behind Obsyde."
+                       data-preview-icon="fa-solid fa-fingerprint">About</a>
+                </li>
+                <li>
+                    <a href="/pages/stack.html"
+                       data-preview-title="02 // System Arsenal"
+                       data-preview-desc="Languages, frameworks, and tools powering my builds."
+                       data-preview-icon="fa-solid fa-microchip">Stack</a>
+                </li>
+                <li>
+                    <a href="/pages/projects.html"
+                       data-preview-title="03 // Selected Works"
+                       data-preview-desc="Interactive case studies, live demos, and code architecture."
+                       data-preview-icon="fa-solid fa-code-branch">Projects</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="topbar-actions">
+            <div class="topbar-search">
+                <div class="search-container" id="search-container">
+                    <button class="search-toggle-btn" id="search-toggle" aria-label="Toggle Search">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    </button>
+                    <input type="text" id="portfolio-search" placeholder="Search pages, blogs..." autocomplete="off">
+                    <kbd class="search-shortcut">Ctrl K</kbd>
+                    <button class="search-close-btn" id="search-close" aria-label="Close Search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="search-dropdown" id="search-dropdown"></div>
+                </div>
+            </div>
+            <div class="settings-wrapper">
+                <button class="topbar-settings-menu" id="settings-btn" aria-label="Open Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+                <div class="action-center" id="action-center">
+                    <div class="ac-header"><span>Settings</span><span class="ac-badge">v2.0</span></div>
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Navigation">
+                <i class="fa-solid fa-bars" id="menuToggleIcon"></i>
+            </button>
+            <div class="topbar-cta">
+                <a href="/pages/contact.html" class="cta-button">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main class="projects-page-main">
+    <section class="projects-hero-section py-6">
+        <div class="obsyde-container" style="max-width: 800px;">
+            <div class="mb-4">
+                <a href="../blog.html" class="text-accent font-mono" style="font-size: 0.85rem; text-decoration: none;">
+                    <i class="fa-solid fa-arrow-left-long"></i> Back to All Transmissions
+                </a>
+            </div>
+            <div class="blog-meta mb-2">
+                <span class="blog-date">Nov 30, 2026</span>
+                <span class="blog-read-time"><i class="fa-regular fa-clock"></i> 3 min read</span>
+            </div>
+            <h1 class="about-headline float-up" style="font-size: 2.4rem; margin-bottom: 20px;">
+                Accepted Payment Methods &amp; Billing Guide
+            </h1>
+            <div class="proj-tags mb-4">
+                <span class="proj-tag">Billing</span>
+                <span class="proj-tag">Payments</span>
+                <span class="proj-tag">Guide</span>
+            </div>
+            <div class="about-story-card float-up" style="display: flex; flex-direction: column; gap: 20px; line-height: 1.7; font-size: 0.95rem;">
+                <p>When partnering on custom web architecture, UI design builds, or full-stack development, ensuring a streamlined and secure transaction process is essential. This guide outlines the accepted payment options and standard billing milestones for all projects commissioned through Obsyde.</p>
+                <h3 style="color: var(--text-primary); font-family: 'Syne', sans-serif; margin-top: 10px;">1. Standard Payment Methods</h3>
+                <p>To accommodate different workflows and regional preferences, transactions can be processed through the following secure channels:</p>
+                <ul style="padding-left: 20px; color: var(--text-body);">
+                    <li><strong>Bank Transfers &amp; Direct Wire:</strong> Recommended for enterprise or larger project scopes.</li>
+                    <li><strong>Major Credit &amp; Debit Cards:</strong> Processed securely via encrypted invoice links.</li>
+                    <li><strong>Digital Wallets &amp; Regional Gateways:</strong> Supported upon prior request in the project brief.</li>
+                </ul>
+                <h3 style="color: var(--text-primary); font-family: 'Syne', sans-serif; margin-top: 10px;">2. Milestone-Based Billing Structure</h3>
+                <p>To protect both client interests and development schedules, standard projects follow a structured milestone deposit model:</p>
+                <ul style="padding-left: 20px; color: var(--text-body);">
+                    <li><strong>Initial Deposit (50%):</strong> Required prior to kickoff and code architecture initialization.</li>
+                    <li><strong>Final Delivery (50%):</strong> Due upon successful review, staging deployment, and client sign-off before full repository handoff.</li>
+                </ul>
+                <div class="form-notice-box" style="margin-top: 10px;">
+                    <i class="fa-solid fa-circle-info" style="color: var(--red-hover); margin-top: 3px;"></i>
+                    <p>Have specific billing requirements or need an official purchase order invoice? Mention it in the <a href="../../contact.html" style="color: var(--red-hover);">contact form</a> and we will accommodate your workflow.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer" id="site-footer">
+    <div class="footer-container">
+        <div class="footer-bottom"><span class="footer-copy">© 2026 OBSYDE • DEVELOPER PORTFOLIO</span></div>
+    </div>
+</footer>
+<script src="../../../assets/js/main.js"></script>
+</body>
+</html>

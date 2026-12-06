@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obsyde • Built Different • Made Distinct</title>
+    <link rel="stylesheet" href="./assets/css/pages.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <link rel="icon" type="image/png" href="./assets/images/Sample 2.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    
+<!-- ================================
+   TOPBAR
+================================ -->
+<header class="site-header" id="site-header">
+    <div class="header-container">
+        <!-- Logo -->
+        <a href="/index.html" class="topbar-logo">
+            <img src="/assets/images/Sample 2.png" alt="Obsyde Logo">
+            <span class="logo-text">Obsyde</span>
+        </a>
+
+        <!-- Mobile-Only Topbar Live Time & Date -->
+        <div class="topbar-datetime" id="topbarDateTime" aria-label="Current Date and Time">
+            <span class="tb-time" id="tbTime">--:--</span>
+            <span class="tb-date" id="tbDate">--- --</span>
+        </div>
+
+        <!-- Nav Links -->
+        <nav class="topbar-nav" id="topbarNav">
+            <ul>
+                <li>
+                    <a href="/pages/about.html"
+                       data-preview-title="01 // Identity & Lore"
+                       data-preview-desc="Who I am, my design philosophy, and the story behind Obsyde."
+                       data-preview-icon="fa-solid fa-fingerprint">About</a>
+                </li>
+                <li>
+                    <a href="/pages/stack.html"
+                       data-preview-title="02 // System Arsenal"
+                       data-preview-desc="Languages, frameworks, and tools powering my builds."
+                       data-preview-icon="fa-solid fa-microchip">Stack</a>
+                </li>
+                <li>
+                    <a href="/pages/projects.html"
+                       data-preview-title="03 // Selected Works"
+                       data-preview-desc="Interactive case studies, live demos, and code architecture."
+                       data-preview-icon="fa-solid fa-code-branch">Projects</a>
+                </li>
+            </ul>
+        </nav>
+
+        <!-- Right Side Group -->
+        <div class="topbar-actions">
+            <!-- Search Bar Container -->
+            <div class="topbar-search">
+                <div class="search-container" id="search-container">
+                    <button class="search-toggle-btn" id="search-toggle" aria-label="Toggle Search">
+                        <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    </button>
+                    <input type="text" id="portfolio-search" placeholder="Search pages, blogs, socials..." autocomplete="off">
+                    <kbd class="search-shortcut">Ctrl K</kbd>
+                    <button class="search-close-btn" id="search-close" aria-label="Close Search">
+                        <i class="fa-solid fa-xmark"></i>
+                    </button>
+                    <div class="search-dropdown" id="search-dropdown"></div>
+                </div>
+            </div>
+
+            <!-- Settings & Action Center -->
+            <div class="settings-wrapper">
+                <button class="topbar-settings-menu" id="settings-btn" aria-label="Open Settings">
+                    <i class="fa-solid fa-gear"></i>
+                </button>
+
+                <!-- Settings Dropdown -->
+                <div class="action-center" id="action-center">
+                    <div class="ac-header">
+                        <span>Settings</span>
+                        <span class="ac-badge">v2.0</span>
+                    </div>
+
+                    <div class="obsyde-hud-settings">
+                        <div class="hud-segmented-control" role="tablist">
+                            <div class="hud-segment-glider" id="hudGlider"></div>
+                            <button type="button" class="hud-segment-btn active" data-hud-tab="visuals" role="tab" aria-selected="true">
+                                <i class="fa-solid fa-palette"></i> Visuals
+                            </button>
+                            <button type="button" class="hud-segment-btn" data-hud-tab="system" role="tab" aria-selected="false">
+                                <i class="fa-solid fa-sliders"></i> System &amp; OS
+                            </button>
+                        </div>
+
+                        <div class="hud-tab-pane active" id="hud-pane-visuals">
+                            <div class="hud-group">
+                                <span class="hud-group-label">Theme Matrix</span>
+                                <div class="hud-micro-grid grid-2">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="theme" data-value="dark">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="#0D090A"/>
+                                            <circle cx="14" cy="14" r="5" fill="#9E2A3B"/>
+                                            <rect x="24" y="11" width="32" height="6" rx="2" fill="#2A1D20"/>
+                                            <rect x="10" y="25" width="60" height="10" rx="3" fill="#171113" stroke="#362428"/>
+                                        </svg>
+                                        <span class="wf-title">Dark</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="theme" data-value="light">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="#F7F3F4"/>
+                                            <circle cx="14" cy="14" r="5" fill="#8B1E2F"/>
+                                            <rect x="24" y="11" width="32" height="6" rx="2" fill="#E3D7DA"/>
+                                            <rect x="10" y="25" width="60" height="10" rx="3" fill="#FFFFFF" stroke="#DFCACE"/>
+                                        </svg>
+                                        <span class="wf-title">Light</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="hud-group">
+                                <span class="hud-group-label">Topbar Style</span>
+                                <div class="hud-micro-grid grid-3">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="topbar" data-value="default">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="4" y="4" width="72" height="8" rx="2" fill="var(--red-hover)" fill-opacity="0.35" stroke="var(--red-hover)"/>
+                                            <rect x="12" y="18" width="56" height="18" rx="3" fill="var(--border-subtle)"/>
+                                        </svg>
+                                        <span class="wf-title">Default</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="topbar" data-value="floating">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="12" y="6" width="56" height="7" rx="3.5" fill="var(--red-hover)"/>
+                                            <rect x="12" y="19" width="56" height="17" rx="3" fill="var(--border-subtle)"/>
+                                        </svg>
+                                        <span class="wf-title">Floating</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="topbar" data-value="attached">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <path d="M0 5C0 2.23858 2.23858 0 5 0H75C77.7614 0 80 2.23858 80 5V9H0V5Z" fill="var(--red-hover)"/>
+                                            <rect x="12" y="16" width="56" height="20" rx="3" fill="var(--border-subtle)"/>
+                                        </svg>
+                                        <span class="wf-title">Attached</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="hud-group">
+                                <span class="hud-group-label">Footer Style</span>
+                                <div class="hud-micro-grid grid-3">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="footer" data-value="default">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="12" y="8" width="56" height="18" rx="3" fill="var(--border-subtle)"/>
+                                            <rect x="4" y="32" width="72" height="8" rx="2" fill="var(--red-hover)" fill-opacity="0.35" stroke="var(--red-hover)"/>
+                                        </svg>
+                                        <span class="wf-title">Default</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="footer" data-value="floating">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="12" y="8" width="56" height="17" rx="3" fill="var(--border-subtle)"/>
+                                            <rect x="12" y="31" width="56" height="7" rx="3.5" fill="var(--red-hover)"/>
+                                        </svg>
+                                        <span class="wf-title">Floating</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="footer" data-value="attached">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="12" y="8" width="56" height="20" rx="3" fill="var(--border-subtle)"/>
+                                            <path d="M0 35H80V39C80 41.7614 77.7614 44 75 44H5C2.23858 44 0 41.7614 0 39V35Z" fill="var(--red-hover)"/>
+                                        </svg>
+                                        <span class="wf-title">Attached</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <div class="hud-group">
+                                <span class="hud-group-label">Back to Top</span>
+                                <div class="hud-micro-grid grid-3">
+                                    <button type="button" class="hud-wireframe-card active" data-setting="btt" data-value="default">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="10" y="8" width="60" height="20" rx="3" fill="var(--border-subtle)"/>
+                                            <circle cx="65" cy="34" r="4.5" stroke="var(--red-hover)" stroke-width="1.5" stroke-dasharray="2 1.5"/>
+                                            <path d="M65 36V32M65 32L63.5 33.5M65 32L66.5 33.5" stroke="var(--red-hover)" stroke-width="1.2" stroke-linecap="round"/>
+                                        </svg>
+                                        <span class="wf-title">Default</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="btt" data-value="floating">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="10" y="8" width="60" height="28" rx="3" fill="var(--border-subtle)"/>
+                                            <circle cx="63" cy="31" r="6" fill="var(--red-hover)"/>
+                                            <path d="M63 33.5V28.5M63 28.5L61 30.5M63 28.5L65 30.5" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"/>
+                                        </svg>
+                                        <span class="wf-title">Floating</span>
+                                    </button>
+                                    <button type="button" class="hud-wireframe-card" data-setting="btt" data-value="attached">
+                                        <svg class="wf-svg" viewBox="0 0 80 44" fill="none">
+                                            <rect width="80" height="44" rx="5" fill="var(--bg-card)"/>
+                                            <rect x="10" y="7" width="60" height="21" rx="3" fill="var(--border-subtle)"/>
+                                            <path d="M0 33H80V39C80 41.7614 77.7614 44 75 44H5C2.23858 44 0 41.7614 0 39V33Z" fill="var(--border-default)"/>
+                                            <rect x="30" y="35.5" width="20" height="5" rx="2.5" fill="var(--red-hover)"/>
+                                        </svg>
+                                        <span class="wf-title">Attached</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="hud-tab-pane" id="hud-pane-system">
+                            <div class="hud-group pc-only-block">
+                                <span class="hud-group-label">OS Interface // Desktop</span>
+                                <div class="hud-os-grid">
+                                    <button type="button" class="hud-os-card active" data-setting="os" data-value="default"><i class="fa-solid fa-bolt"></i><span>Default</span></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="macos"><i class="fa-brands fa-apple"></i><span>MacOS</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="win11"><i class="fa-brands fa-windows"></i><span>Windows 11</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="win10"><i class="fa-brands fa-windows"></i><span>Windows 10</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="linux-kde"><i class="fa-brands fa-linux"></i><span>Linux KDEs</span><em class="badge-soon">Soon</em></button>
+                                </div>
+                            </div>
+
+                            <div class="hud-group mobile-only-block">
+                                <span class="hud-group-label">OS Interface // Mobile</span>
+                                <div class="hud-os-grid">
+                                    <button type="button" class="hud-os-card active" data-setting="os" data-value="default"><i class="fa-solid fa-bolt"></i><span>Default</span></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="oneui"><i class="fa-solid fa-mobile-screen"></i><span>One UI</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="ios"><i class="fa-brands fa-apple"></i><span>iOS</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="ipados"><i class="fa-solid fa-tablet-screen-button"></i><span>iPadOS</span><em class="badge-soon">Soon</em></button>
+                                    <button type="button" class="hud-os-card" data-setting="os" data-value="winphone"><i class="fa-brands fa-windows"></i><span>Windows Phone</span><em class="badge-soon">Soon</em></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle Mobile Navigation" aria-controls="topbarNav" aria-expanded="false">
+                <i class="fa-solid fa-bars" id="menuToggleIcon"></i>
+            </button>
+
+            <!-- CTA Button -->
+            <div class="topbar-cta">
+                <a href="/pages/contact.html" class="cta-button">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Nav Hover Preview Modal (Desktop) -->
+    <div class="nav-preview-modal" id="nav-preview-modal" aria-hidden="true">
+        <div class="npm-header">
+            <div class="npm-icon-box"><i id="npm-icon" class="fa-solid fa-fingerprint"></i></div>
+            <span class="npm-title" id="npm-title">01 // Identity & Lore</span>
+        </div>
+        <p class="npm-desc" id="npm-desc">Who I am, my design philosophy, and the story behind Obsyde.</p>
+        <div class="npm-footer">
+            <span class="npm-hint">Click link to jump</span>
+            <i class="fa-solid fa-arrow-right-long"></i>
+        </div>
+    </div>
+</header>
+
+<!-- ================================
+   MAIN CONTENT
+================================ -->
+<main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero-section py-6" id="home">
+        <div class="obsyde-container">
+            <div class="hero-grid">
+                <!-- Hero Intro Text -->
+                <div class="hero-intro slide-in-left">
+                    <h1 class="seo-title">Abir Biswas // Full-Stack &amp; UI Developer Portfolio</h1>
+                    <h2 class="hero-title"><span class="highlight-red text-accent" id="typed-text">Hi, I am Abir</span><span class="typing-cursor" aria-hidden="true">_</span></h2>
+                    <p class="hero-description">
+                        A 14-year-old passionate developer engineering web experiences, Python scripts, and clean custom code with modern architecture.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="cta-button">Explore Projects <i class="fa-solid fa-arrow-down"></i></a>
+                        <a href="./pages/contact.html" class="cta-secondary-btn">Contact Me</a>
+                    </div>
+                </div>
+
+                <!-- Interactive Code Window -->
+                <div class="code-window slide-in-right" id="heroCodeWindow">
+                    <div class="code-window-header">
+                        <p class="code-window-title" id="codeWindowTitle">index.html</p>
+                        <div class="code-window-actions">
+                            <button class="code-copy-btn" id="codeCopyBtn" type="button" aria-label="Copy code">
+                                <i class="fa-regular fa-copy"></i>
+                                <span>Copy</span>
+                            </button>
+                            <div class="window-controls" aria-hidden="true">
+                                <span class="window-control-btn"></span>
+                                <span class="window-control-btn"></span>
+                                <span class="window-control-btn"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="code-tabs-bar tab-list" role="tablist" aria-label="Code samples">
+                        <button class="code-tab active" data-tab="html" type="button" role="tab" aria-selected="true" tabindex="0">HTML</button>
+                        <button class="code-tab" data-tab="python" type="button" role="tab" aria-selected="false" tabindex="-1">Python</button>
+                        <button class="code-tab" data-tab="javascript" type="button" role="tab" aria-selected="false" tabindex="-1">JavaScript</button>
+                    </div>
+                    <div class="code-editor-body code-window-body" role="tabpanel" aria-label="Code sample">
+                        <div class="code-line-numbers" id="codeLineNumbers" aria-hidden="true"></div>
+                        <pre class="code-pre code-content-pane" id="codeContentPane"><code id="codeViewer" class="language-html"></code></pre>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. STATISTICS (4-CARD GRID) -->
+    <section class="stats-section py-4">
+        <div class="obsyde-container">
+            <div class="stats-row stats-row-4">
+                <a href="./pages/about.html" class="stat-card float-up">
+                    <div class="stat-copy">
+                        <span class="stat-number dynamic-age" id="developerAge">14</span>
+                        <span class="stat-label">years old</span>
+                    </div>
+                    <div class="stat-icon-wrapper" aria-hidden="true">
+                        <i class="fa-solid fa-cake-candles stat-icon"></i>
+                    </div>
+                </a>
+                <a href="./pages/explore/skills.html" class="stat-card float-up" style="animation-delay: 0.1s;">
+                    <div class="stat-copy">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">years coding exp</span>
+                    </div>
+                    <div class="stat-icon-wrapper" aria-hidden="true">
+                        <i class="fa-solid fa-code stat-icon"></i>
+                    </div>
+                </a>
+                <a href="./pages/projects.html" class="stat-card float-up" style="animation-delay: 0.2s;">
+                    <div class="stat-copy">
+                        <span class="stat-number" id="projectCount">17+</span>
+                        <span class="stat-label">completed projects</span>
+                    </div>
+                    <div class="stat-icon-wrapper" aria-hidden="true">
+                        <i class="fa-solid fa-folder-open stat-icon"></i>
+                    </div>
+                </a>
+                <a href="./pages/partners.html" class="stat-card float-up" style="animation-delay: 0.3s;">
+                    <div class="stat-copy">
+                        <span class="stat-number" id="partnerCount">4+</span>
+                        <span class="stat-label">trusted partners</span>
+                    </div>
+                    <div class="stat-icon-wrapper" aria-hidden="true">
+                        <i class="fa-solid fa-handshake stat-icon"></i>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. ABOUT SECTION -->
+    <section class="about-section py-6" id="about">
+        <div class="obsyde-container">
+            <h2 class="section-title mb-4">About Me</h2>
+
+            <div class="about-grid">
+                <div class="profile-image-container float-up" id="profileCarousel">
+                    <div class="carousel-image-wrapper">
+                        <img id="carouselImage"
+                             src="./assets/images/abir1.jpg"
+                             alt="Abir Biswas"
+                             class="profile-img active-slide"
+                             onerror="this.src='https://via.placeholder.com/400x400/111111/40E0D0?text=A.B.I.R';">
+
+                        <img id="carouselImageNext"
+                             src=""
+                             alt="Abir Biswas"
+                             class="profile-img next-slide"
+                             aria-hidden="true">
+
+                        <button class="carousel-arrow prev-arrow" id="prevPhotoBtn" aria-label="Previous photo">
+                            <i class="fa-solid fa-chevron-left"></i>
+                        </button>
+                        <button class="carousel-arrow next-arrow" id="nextPhotoBtn" aria-label="Next photo">
+                            <i class="fa-solid fa-chevron-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="profile-caption" id="profileCaption">
+                        Abir Biswas — Developer &amp; Founder of Obsyde (1/2)
+                    </div>
+                </div>
+
+                <div class="about-bento-stack">
+                    <div class="bento-card float-up" style="animation-delay: 0.1s;">
+                        <h3>The Developer Lore</h3>
+                        <p>I build functional, beautiful, and maintainable software. Driven by a deep curiosity for high-performance frontend interfaces and scalable backend solutions, I turn concepts into modern digital realities.</p>
+                        <div class="mt-3">
+                            <a href="./pages/about.html" class="cta-secondary-btn">Learn More <i class="fa-solid fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="bento-card float-up" style="animation-delay: 0.2s;">
+                        <h3>Curriculum Vitae</h3>
+                        <p>Explore my full work history, technical proficiencies, and credentials. <em>(Note: CV file is currently under preparation).</em></p>
+                        <div class="mt-3">
+                            <a href="assets/documents/CV.pdf" target="_blank" rel="noopener noreferrer" class="cta-secondary-btn cv-btn-disabled" id="cvPreviewBtn">Preview CV <i class="fa-solid fa-file-pdf"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. TECH STACK MATRIX -->
+    <section class="stack-section py-6" id="stack">
+        <div class="obsyde-container">
+            <h2 class="section-title">System Arsenal</h2>
+            <p class="section-subtitle mb-4">Core technologies, libraries, and deployment tools powering Obsyde.</p>
+        </div>
+
+        <div class="skills-marquee-wrapper" id="skillsMarquee">
+            <div class="marquee-track" id="marqueeTrack"></div>
+        </div>
+
+        <div class="skill-preview-popup" id="skillPreviewPopup" aria-hidden="true" role="link" tabindex="0">
+            <div class="spp-header">
+                <span class="spp-title" id="sppTitle">HTML5</span>
+                <span class="spp-badge">Official Docs</span>
+            </div>
+            <p class="spp-desc" id="sppDesc">Standard markup language for documents designed to be displayed in a web browser.</p>
+            <span class="spp-action">Click to visit official site <i class="fa-solid fa-arrow-up-right-from-square"></i></span>
+        </div>
+    </section>
+
+    <!-- 5. FEATURED PROJECTS -->
+    <section class="projects-section py-6" id="projects">
+        <div class="obsyde-container">
+            <div class="section-header-flex">
+                <h2 class="section-title">Selected Works</h2>
+                <a href="./pages/projects.html" class="view-all-link header-inline-link">View All Projects <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="projects-grid" id="featuredProjectsContainer">
+                <!-- Rendered dynamically or via static placeholders -->
+                <div class="project-card">
+                    <div class="project-thumb"></div>
+                    <div class="project-info">
+                        <span class="project-cat">Web Application</span>
+                        <h3>Obsyde Portfolio v2.0</h3>
+                        <p>Futuristic OS-inspired developer portfolio built with modular CSS and vanilla JS.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mobile-view-all-container">
+                <a href="./pages/projects.html" class="btn-view-all-block">
+                    <span>View All Projects</span>
+                    <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. CONTACT FORM SECTION -->
+    <section class="contact-section py-6" id="contact">
+        <div class="obsyde-container">
+            <div class="contact-box">
+                <h2 class="section-title text-center">Let's Talk</h2>
+                <p class="text-center text-muted mt-2 mb-4">Send a message and I'll respond as soon as possible.</p>
+                <form id="contactForm" class="contact-form abir-form" action="https://formspree.io/f/mzerqygp" method="POST">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" class="form-control" id="name" name="name" placeholder="Abir Biswas" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" class="form-control" id="email" name="email" placeholder="abirxxdbrine2024@gmail.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Description</label>
+                        <textarea class="form-control" id="message" name="message" rows="4" placeholder="How can I help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="btn-submit-message" id="formSubmitBtn">
+                        <span>Submit Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ================================
+   SYSTEM DOCK FOOTER
+================================ -->
+<footer class="site-footer" id="site-footer">
+    <div class="footer-container">
+        <!-- Tier 1: Action Banner -->
+        <div class="footer-top">
+            <div class="footer-cta-copy">
+                <h2>Ready to build something distinct?</h2>
+                <p>Available for freelance architecture, UI engineering, and full-stack builds.</p>
+            </div>
+            <div class="footer-cta-actions">
+                <button class="footer-copy-btn" id="copy-email-btn" data-email="abirxxdbrine2024@gmail.com" aria-label="Copy Email">
+                    <i class="fa-regular fa-copy" id="copy-icon"></i>
+                    <span id="copy-text">abirxxdbrine2024@gmail.com</span>
+                </button>
+                <a href="/pages/contact.html" class="cta-button">Let's Talk <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <!-- Tier 2: Modular Grid -->
+        <div class="footer-middle">
+            <div class="footer-brand">
+                <a href="/index.html" class="footer-logo">
+                    <img src="./assets/images/Sample 2.png" alt="Obsyde Logo">
+                    <span>Obsyde</span>
+                </a>
+                <p class="footer-tagline">Built Different • Made Distinct</p>
+                
+                <div class="footer-status-pill footer-datetime" id="footerDateTime">
+                    <span class="status-dot"></span>
+                    <span class="status-text">ONLINE • <span id="user-location">LOCATING...</span> <span id="dhaka-clock">00:00</span></span>
+                </div>
+
+                <!-- Social Bubbles -->
+                <div class="footer-socials">
+                    <a href="https://www.youtube.com/@AestheticAbirOfficial" target="_blank" rel="noopener noreferrer" class="footer-bubble" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/you_guessed_it_right_/" target="_blank" rel="noopener noreferrer" class="footer-bubble" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@_mystry._.reyal_" target="_blank" rel="noopener noreferrer" class="footer-bubble" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="https://github.com/MysTry-CTRL/" target="_blank" rel="noopener noreferrer" class="footer-bubble" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links-group">
+                <div class="footer-col">
+                    <span class="footer-col-title">Navigation</span>
+                    <ul>
+                        <li><a href="/index.html">Home</a></li>
+                        <li><a href="/pages/about.html">About</a></li>
+                        <li><a href="/pages/projects.html">Projects</a></li>
+                        <li><a href="/pages/contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-col-title">Explore</span>
+                    <ul>
+                        <li><a href="/pages/explore/skills.html">Skills Matrix</a></li>
+                        <li><a href="/pages/explore/feedback.html">Feedback</a></li>
+                        <li><a href="/pages/explore/blog.html">Blog</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <span class="footer-col-title">System</span>
+                    <ul>
+                        <li><a href="/pages/system/updates.html">Update Catalogue</a></li>
+                        <li><a href="/pages/partners.html">Partners &amp; Allies</a></li>
+                        <li><a href="/pages/system/terms.html">Terms and Conditions</a></li>
+                        <li><a href="/pages/system/privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <div class="footer-bottom">
+            <span class="footer-copy">© 2026 OBSYDE</span>
+        </div>
+    </div>
+</footer>
+
+<!-- ================================
+   CUSTOM OBSYDE CV MODAL
+================================ -->
+<div class="obsyde-modal-backdrop" id="cvModalBackdrop" aria-hidden="true">
+    <div class="obsyde-modal" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+        <!-- Window Header -->
+        <div class="obsyde-modal-header">
+            <span class="obsyde-modal-sys">SYSTEM // DOCUMENT_VIEWER</span>
+            <button class="obsyde-modal-close" id="cvModalClose" aria-label="Close Modal">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+        </div>
+
+        <!-- Modal Body -->
+        <div class="obsyde-modal-body">
+            <div class="modal-status-badge">
+                <span class="status-pulse"></span>
+                <span>COMPILING // v2.0</span>
+            </div>
+            <h3 id="cvModalTitle">Curriculum Vitae Pending</h3>
+            <p>
+                My formal CV is currently being compiled and formatted to match the <strong>Obsyde v2.0</strong> architecture. Check back soon for the downloadable PDF, or reach out directly if you need my credentials right away.
+            </p>
+        </div>
+
+        <!-- Modal Footer Actions -->
+        <div class="obsyde-modal-footer">
+            <button type="button" class="cta-secondary-btn" id="cvModalDismiss">Dismiss</button>
+            <a href="./pages/contact.html" class="cta-button">Contact Me <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+        </div>
+    </div>
+</div>
+<button type="button" id="backToTopBtn" class="obsyde-back-to-top" aria-label="Scroll back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+    <span class="btt-text">Top</span>
+</button>
+<!-- ================================
+   OBSYDE v2.0 WELCOME & FULLSCREEN TOUR MODAL
+================================ -->
+<div class="obsyde-tour-overlay" id="obsydeTourOverlay" aria-hidden="true" aria-modal="true" role="dialog" aria-labelledby="tourMainHeading">
+    <div class="obsyde-deck-wrapper" id="obsydeDeckWrapper">
+        <div class="deck-back-card deck-card-left" aria-hidden="true"></div>
+        <div class="deck-back-card deck-card-right" aria-hidden="true"></div>
+        <div class="obsyde-welcome-card" id="obsydeWelcomeCard">
+            <div class="tour-stage-welcome" id="tourStageWelcome">
+                <div class="welcome-image-cap">
+                    <img src="assets/images/updates/v2.0/obsyde_logo_short_card.png" alt="Obsyde v2.0" class="cap-hero-img">
+                </div>
+                <div class="welcome-card-content">
+                    <h2 id="tourMainHeading" class="welcome-morph-heading">
+                        Welcome to
+                        <span class="brand-particle-stage" aria-label="Obsyde">
+                            <span class="brand-word-canvas" id="brandWordText">A.B.I.R</span>
+                            <canvas id="dustParticleCanvas"></canvas>
+                        </span>
+                        <span class="version-tag">v2.0</span>
+                    </h2>
+                    <p class="welcome-morph-desc">We have switched from <strong>A.B.I.R</strong> to <strong>Obsyde</strong> — rebuilt from the ground up with an OS-inspired interface, instant keyboard search, and modular architecture. Welcome to the new experience!</p>
+                    <div class="welcome-card-footer">
+                        <button type="button" class="welcome-dismiss-link" id="welcomeNoThanksBtn">No, Thanks!</button>
+                        <button type="button" class="cta-button welcome-explore-btn" id="welcomeExploreBtn">Explore Feature <i class="fa-solid fa-arrow-right"></i></button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tour-stage-fullscreen" id="tourStageFullscreen" aria-hidden="true">
+                <div class="fs-tour-topbar">
+                    <span class="fs-brand-badge">OBSYDE v2.0 TOUR</span>
+                    <div class="fs-step-dots" id="fsStepDots">
+                        <span class="fs-dot active" data-step="0"></span><span class="fs-dot" data-step="1"></span><span class="fs-dot" data-step="2"></span><span class="fs-dot" data-step="3"></span>
+                    </div>
+                    <span class="fs-step-counter" id="fsStepCounter">01 / 04</span>
+                </div>
+                <div class="fs-tour-body" id="fsTourBody">
+                    <div class="fs-slide active" data-slide="0">
+                        <div class="fs-slide-text"><span class="fs-slide-kicker">01 // ARCHITECTURE REBORN</span><h2 class="fs-slide-title">Welcome Aboard</h2><p class="fs-slide-desc">A familiar portfolio, redesigned to perfection. Explore new settings and themes and make the site truly yours.</p></div>
+                        <div class="fs-slide-media"><img src="assets/images/updates/v2.0/obsyde_home_upd_pg1.png" alt="Obsyde Home Redesign" class="fs-showcase-img"></div>
+                    </div>
+                    <div class="fs-slide" data-slide="1">
+                        <div class="fs-slide-text"><span class="fs-slide-kicker">02 // VISUAL IDENTITY</span><h2 class="fs-slide-title">From <span class="theme-transition-word" id="themeTransitionWord">Wrapped Forest</span> to <span class="text-crimson-highlight">Crimson Red</span></h2><p class="fs-slide-desc">We retired the old muted forest palette in favor of a bold, high-contrast crimson and deep maroon matrix — engineered for sharper readability, richer depth, and unmistakable character.</p></div>
+                        <div class="fs-slide-media"><img src="assets/images/updates/v2.0/obsyde_colour_upd_pg2.png" alt="Crimson Red Theme Update" class="fs-showcase-img"></div>
+                    </div>
+                    <div class="fs-slide" data-slide="2">
+                        <div class="fs-slide-text"><span class="fs-slide-kicker">03 // SYSTEM CUSTOMIZATION</span><h2 class="fs-slide-title">Introducing Settings</h2><p class="fs-slide-desc">A new way to reimagine your website — from themes to floatiness, to OS-inspired themes, all in one place. Try it out now!</p></div>
+                        <div class="fs-slide-media"><img src="assets/images/updates/v2.0/obsyde_settings_ud_pg3.png" alt="Obsyde Settings HUD" class="fs-showcase-img"></div>
+                    </div>
+                    <div class="fs-slide" data-slide="3">
+                        <div class="fs-slide-text fs-customizer-controls">
+                            <span class="fs-slide-kicker">04 // LIVE PERSONALIZATION</span><h2 class="fs-slide-title">Your space, your rules.</h2><p class="fs-slide-desc">Make it yours.</p>
+                            <div class="tour-control-group"><label class="tour-control-label">Color Matrix</label><div class="tour-segmented-btns" id="tourThemeBtns"><button type="button" class="tour-opt-btn active" data-theme-val="dark"><i class="fa-solid fa-moon"></i> Dark</button><button type="button" class="tour-opt-btn" data-theme-val="light"><i class="fa-solid fa-sun"></i> Light</button></div></div>
+                            <div class="tour-control-group"><label class="tour-control-label">Topbar Floatiness</label><div class="tour-segmented-btns" id="tourFloatBtns"><button type="button" class="tour-opt-btn active" data-float-val="default">Default</button><button type="button" class="tour-opt-btn" data-float-val="float">Float</button><button type="button" class="tour-opt-btn" data-float-val="attached">Attached</button></div></div>
+                            <div class="tour-control-group tour-os-muted"><div class="tour-label-row"><label class="tour-control-label">OS Inspired Themes</label><span class="coming-soon-pill">Coming Soon!</span></div><div class="tour-segmented-btns disabled" aria-disabled="true"><button type="button" class="tour-opt-btn" disabled>macOS</button><button type="button" class="tour-opt-btn" disabled>Windows 11</button><button type="button" class="tour-opt-btn" disabled>Hyprland</button></div></div>
+                        </div>
+                        <div class="fs-slide-media">
+                            <div class="live-site-preview theme-dark float-default" id="liveSitePreview">
+                                <div class="preview-topbar" id="previewTopbar"><div class="preview-brand"><span class="preview-dot"></span><span>Obsyde</span></div><div class="preview-nav-links"><span>About</span><span>Stack</span><span>Projects</span></div><span class="preview-cta-pill">Let's Talk</span></div>
+                                <div class="preview-body"><span class="preview-kicker">DEVELOPER PORTFOLIO</span><h4>Crafting bold digital experiences.</h4><p>Live preview reflecting your chosen theme &amp; topbar layout.</p><div class="preview-cards-row"><div class="preview-mini-card"></div><div class="preview-mini-card"></div><div class="preview-mini-card"></div></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fs-tour-footer" id="fsTourFooter">
+                    <button type="button" class="fs-nav-btn fs-back-btn" id="fsBackBtn"><i class="fa-solid fa-arrow-left"></i> Back</button>
+                    <button type="button" class="cta-button fs-next-btn" id="fsNextBtn">Next <i class="fa-solid fa-arrow-right"></i></button>
+                    <button type="button" class="cta-button fs-finish-btn" id="fsFinishBtn" style="display: none;">start surfing 🏄</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

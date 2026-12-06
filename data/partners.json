@@ -1,0 +1,50 @@
+[
+  {
+    "id": "dreamers-academy",
+    "name": "Dreamers Academy",
+    "role": "Course Instructor",
+    "category": "academy",
+    "description": "Leading tech education academy empowering youth with coding, robotics, and problem-solving skills.",
+    "location": "Bangladesh",
+    "logo": "../assets/images/icons/default-favicon.png",
+    "website": "https://dreamersacademy.com.bd/",
+    "socials": {
+      "youtube": "https://www.youtube.com/@dreamersacademybd",
+      "instagram": "https://www.instagram.com/dreamersacademy2021/",
+      "facebook": "https://www.facebook.com/dreamersacademy.com.bd",
+      "linkedin": "https://bd.linkedin.com/in/dreamersacademy"
+    }
+  },
+  {
+    "id": "nasyat-al-zaman",
+    "name": "Nasyat Al Zaman",
+    "role": "Close Friend",
+    "category": "friend",
+    "description": "Collaborator on creative side-projects, UI experiments, and front-end tools.",
+    "location": "Bangladesh",
+    "logo": "../assets/images/icons/default-favicon.png",
+    "website": "https://bootsfind.netlify.app/",
+    "socials": {
+      "youtube": "https://youtube.com/@nasayatalzaman_909",
+      "instagram": "https://www.instagram.com/iced_cold_raven.jr/"
+    }
+  },
+  {
+    "id": "red-flag-studios",
+    "name": "Red Flag Studios",
+    "role": "Game Development Studios",
+    "category": "friend",
+    "description": "Collaborator on developing a gaming site for the game developers in their team.",
+    "location": "Bangladesh",
+    "logo": "../assets/images/icons/pepe-studios.png",
+    "website": "https://pepestudios.netlify.app/",
+    "socials": {
+      "youtube":"",
+      "instagram":"",
+      "facebook":"",
+      "linkedin":"",
+      "x":"",
+      "tiktok":""
+    }
+  }
+]
